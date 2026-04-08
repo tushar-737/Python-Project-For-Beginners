@@ -3,7 +3,7 @@
 This repository contains beginner-friendly Python projects created to practice core programming concepts, logic building, and problem solving.
 
 ## Projects Included
-
+ 
 1. Calculator
 2. To-Do List
 3. Password Generator
